@@ -6,6 +6,8 @@
 
 #include "mecard.h"
 
+#include <algorithm>
+#include <iterator>
 #include <vector>
 
 using namespace Prison;

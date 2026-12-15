@@ -10,6 +10,7 @@
 #include "barcode.h"
 #include "prison.h"
 
+#include <QColor>
 #include <QImage>
 #include <QVariant>
 

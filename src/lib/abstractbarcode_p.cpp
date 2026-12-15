@@ -6,8 +6,6 @@
 
 #include "abstractbarcode_p.h"
 
-#include <QColor>
-
 using namespace Prison;
 
 AbstractBarcodePrivate::AbstractBarcodePrivate(Barcode::Dimensions dim)

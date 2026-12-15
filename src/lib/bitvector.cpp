@@ -6,6 +6,8 @@
 
 #include "bitvector_p.h"
 
+#include <QDebug>
+
 using namespace Prison;
 
 BitVector::BitVector() = default;

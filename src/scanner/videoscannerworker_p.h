@@ -10,7 +10,6 @@
 
 #include <QObject>
 #include <QThread>
-#include <QVideoFrame>
 
 namespace Prison
 {

@@ -7,6 +7,9 @@
 
 #include "format_p.h"
 
+#include <algorithm>
+#include <iterator>
+
 using namespace Prison;
 
 struct format_map_t {

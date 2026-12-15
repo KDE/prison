@@ -13,6 +13,7 @@
 #include <qglobal.h>
 
 #include <memory>
+#include <optional>
 
 class QByteArray;
 class QColor;

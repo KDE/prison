@@ -22,7 +22,6 @@
 
 #include <QColor>
 #include <QPainter>
-#include <QVariant>
 
 using namespace Prison;
 

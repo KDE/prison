@@ -10,9 +10,12 @@
 #include <Prison/Barcode>
 
 #include <QColor>
+#include <QJSValue>
 #include <QQuickPaintedItem>
 
 #include <qqmlregistration.h>
+
+#include <optional>
 
 namespace Prison
 {

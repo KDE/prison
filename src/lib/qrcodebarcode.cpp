@@ -7,6 +7,8 @@
 #include "qrcodebarcode_p.h"
 #include <qrencode.h>
 
+#include <algorithm>
+#include <cctype>
 #include <memory>
 
 using namespace Prison;

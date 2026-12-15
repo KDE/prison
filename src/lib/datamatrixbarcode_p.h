@@ -8,7 +8,6 @@
 #define PRISON_DATAMATRIXBARCODE_H
 
 #include "abstractbarcode_p.h"
-#include "prison_export.h"
 
 namespace Prison
 {

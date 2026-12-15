@@ -11,7 +11,6 @@
 #include "videoscannerframe_p.h"
 #include "videoscannerworker_p.h"
 
-#include <QDebug>
 #include <QImage>
 #include <QTransform>
 

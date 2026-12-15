@@ -6,7 +6,11 @@
 
 #ifndef BARCODEUTIL_H
 #define BARCODEUTIL_H
+#include <QByteArray>
 #include <QList>
+
+class QVariant;
+
 namespace Prison
 {
 namespace BarCodeUtil

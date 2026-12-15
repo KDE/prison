@@ -8,7 +8,8 @@
 #define PRISON_BITVECTOR_P_H
 
 #include <QByteArray>
-#include <QDebug>
+
+class QDebug;
 
 namespace Prison
 {

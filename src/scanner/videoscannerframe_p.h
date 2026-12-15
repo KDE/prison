@@ -12,6 +12,8 @@
 #include <QMetaType>
 #include <QVideoFrame>
 
+#include <cstdint>
+
 namespace Prison
 {
 

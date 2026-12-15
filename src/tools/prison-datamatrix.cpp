@@ -10,8 +10,9 @@
 #include <QImageWriter>
 #include <QStringList>
 
-#include <qtextstream.h>
-#include <stdlib.h>
+#include <QTextStream>
+
+#include <cstdlib>
 
 void error(const QString &error, const QString &errormessage)
 {

@@ -7,8 +7,7 @@
 #include <Prison/ScanResult>
 #include <Prison/VideoScanner>
 
-#include <QQmlEngine>
-#include <QQmlExtensionPlugin>
+#include <qqmlregistration.h>
 
 struct VideoScannerForeign {
     Q_GADGET

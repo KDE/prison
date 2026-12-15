@@ -7,8 +7,6 @@
 #include "videoscannerframe_p.h"
 #include "videoscannerworker_p.h"
 
-#include <QDebug>
-
 using namespace Prison;
 
 namespace Prison

@@ -11,7 +11,6 @@
 #include "prison_debug.h"
 
 #include <QImage>
-#include <QPainter>
 
 using namespace Prison;
 
@@ -53,7 +52,6 @@ QImage Code128Barcode::paintImage()
 
     QImage img(width, 1, QImage::Format_ARGB32);
     img.fill(m_background);
-    QPainter p(&img);
     for (int i = 0; i < bits.size(); ++i) {
         if (bits.at(i)) {
             img.setPixel(QuietZone + i, 0, m_foreground.rgb());

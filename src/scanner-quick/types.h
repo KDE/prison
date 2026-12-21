@@ -3,6 +3,8 @@
     SPDX-License-Identifier: MIT
 */
 
+#pragma once
+
 #include <Prison/Format>
 #include <Prison/ScanResult>
 #include <Prison/VideoScanner>

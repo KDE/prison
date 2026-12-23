@@ -6,4 +6,4 @@ target_sources(prisonquickplugin PRIVATE
 )
 target_link_libraries(prisonquickplugin PRIVATE Qt6::Quick KF6::Prison)
 
-ecm_finalize_qml_module(prisonquickplugin)
+ecm_finalize_qml_module(prisonquickplugin EXPORT KF6PrisonTargets)
